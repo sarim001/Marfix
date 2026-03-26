@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Marfix Technical Services Co. L.L.C</title>
+  <meta name="description" content="Luxury interior design, renovation, fit-out and technical service projects in Dubai. Filter by category." />
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav-wrap" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Marfix home">
+        <span class="brand__mark">MARFIX</span>
+        <span class="brand__sub">Technical Services Co. L.L.C</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="navPanel" aria-expanded="false" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-panel" data-nav-panel id="navPanel" data-open="false">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n-key="nav.home">Home</a></li>
+          <li><a href="services.html" data-i18n-key="nav.services">Services</a></li>
+          <li><a href="projects.html" data-i18n-key="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n-key="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n-key="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang-btn="en">EN</button>
+          <button class="lang-btn" type="button" data-lang-btn="ar">AR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" style="--hero-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=2400&q=80')">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="reveal">
+          <div class="kicker">Dubai interiors • premium finishes</div>
+          <h1 class="serif page-hero__title" data-i18n-key="projects.title">Projects gallery</h1>
+          <p class="page-hero__sub">Hover to preview. Filter to find the right style and scope.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Projects filter and grid">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="serif section-title reveal" style="font-size:38px">Select a category</h2>
+            <p class="section-sub reveal">A clean visual gallery designed to convert.</p>
+          </div>
+        </div>
+
+        <div class="project-toolbar reveal" aria-label="Project category filter">
+          <button class="chip is-active" type="button" data-filter-chip="all" data-i18n-key="filter.all">All</button>
+          <button class="chip" type="button" data-filter-chip="interior" data-i18n-key="filter.interior">Interior Design</button>
+          <button class="chip" type="button" data-filter-chip="renovation" data-i18n-key="filter.renovation">Renovation</button>
+          <button class="chip" type="button" data-filter-chip="fit" data-i18n-key="filter.fitorfit">Fit-Out</button>
+          <button class="chip" type="button" data-filter-chip="technical" data-i18n-key="filter.technical">Technical Services</button>
+        </div>
+
+        <div style="height:22px"></div>
+
+        <div class="project-grid">
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="interior" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.interior">Interior Design</div>
+              <div class="project-card__name">Golden Sand Living</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="renovation" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1523755231516-e43fd2e8dca5?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.renovation">Renovation</div>
+              <div class="project-card__name">Villa Upgrade</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="fit" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.fitorfit">Fit-Out</div>
+              <div class="project-card__name">Office Modern Flow</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="technical" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.technical">Technical Services</div>
+              <div class="project-card__name">Electrical & Plumbing Finish</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="interior" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.interior">Interior Design</div>
+              <div class="project-card__name">Warm Minimal Suite</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="renovation" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.renovation">Renovation</div>
+              <div class="project-card__name">Apartment Redesign</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="fit" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.fitorfit">Fit-Out</div>
+              <div class="project-card__name">Private Showroom</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="technical" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.technical">Technical Services</div>
+              <div class="project-card__name">Clean Technical Integration</div>
+            </div>
+          </a>
+
+          <a class="project-card reveal" href="contact.html" data-project-item data-project-category="interior" style="text-decoration:none">
+            <div class="project-card__media" style="background-image:url('https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="project-card__overlay" aria-hidden="true"></div>
+            <div class="project-card__meta">
+              <div class="project-card__cat" data-i18n-key="filter.interior">Interior Design</div>
+              <div class="project-card__name">Sculpted Living Detail</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-label="Projects CTA">
+      <div class="container cta__inner">
+        <div class="reveal">
+          <div class="kicker">Want this look?</div>
+          <h2 class="serif cta__title">Request a WhatsApp consultation</h2>
+          <p class="cta__sub">Tell us your space details. We will respond with a premium plan.</p>
+        </div>
+        <div class="reveal">
+          <a
+            class="btn btn--primary"
+            href="#"
+            data-wa-text-en="Hi I would like a free consultation. I'm interested in an interior design project in Dubai"
+            data-wa-text-ar="مرحباً، أود استشارة مجانية. أنا مهتم بمشروع تصميم داخلي في دبي"
+          >
+            <span class="btn__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a4 4 0 0 1-4 4H7l-4 4V5a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"></path>
+              </svg>
+            </span>
+            <span>Consult via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer" aria-label="Footer">
+      <div class="container">
+        <div class="footer-line"></div>
+        <div>© <span id="year"></span> Marfix Technical Services Co. L.L.C • Dubai, UAE</div>
+      </div>
+    </section>
+  </main>
+
+  <a
+    class="whatsapp-fab"
+    href="https://wa.me/971501622906?text=Hi%20I%20would%20like%20to%20connect%20regarding%20interior%20services"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 11.5a8.5 8.5 0 0 1-12.8 7.3L4 20l1.2-3.2A8.5 8.5 0 1 1 20 11.5z"></path>
+      <path d="M8.5 9.5c1 2.5 2.5 4 5 5 .8.3 1.5-.2 2-.7l.9-.9"></path>
+    </svg>
+  </a>
+
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

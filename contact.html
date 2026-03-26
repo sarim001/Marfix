@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Marfix | Marfix Technical Services Co. L.L.C</title>
+  <meta name="description" content="Contact Marfix in Dubai for interior design, renovation, fit-out and technical services. WhatsApp lead form." />
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav-wrap" role="banner">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Marfix home">
+        <span class="brand__mark">MARFIX</span>
+        <span class="brand__sub">Technical Services Co. L.L.C</span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-controls="navPanel" aria-expanded="false" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-panel" data-nav-panel id="navPanel" data-open="false">
+        <ul class="nav-links">
+          <li><a href="index.html" data-i18n-key="nav.home">Home</a></li>
+          <li><a href="services.html" data-i18n-key="nav.services">Services</a></li>
+          <li><a href="projects.html" data-i18n-key="nav.projects">Projects</a></li>
+          <li><a href="about.html" data-i18n-key="nav.about">About</a></li>
+          <li><a href="contact.html" data-i18n-key="nav.contact">Contact</a></li>
+        </ul>
+
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button class="lang-btn" type="button" data-lang-btn="en">EN</button>
+          <button class="lang-btn" type="button" data-lang-btn="ar">AR</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" style="--hero-image:url('https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=2400&q=80')">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <div class="reveal">
+          <div class="kicker">Dubai • Interiors & Technical</div>
+          <h1 class="serif page-hero__title" data-i18n-key="contact.title">Contact Marfix</h1>
+          <p class="page-hero__sub">Send your request on WhatsApp. We will respond quickly with the right scope and next steps.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Contact section">
+      <div class="container">
+        <div class="split">
+          <div class="split__copy reveal">
+            <h2 class="serif" style="font-size:30px" data-i18n-key="contact.form.title">Request a WhatsApp consultation</h2>
+            <p style="margin-top:12px; color:var(--muted); line-height:1.85; font-size:14px">
+              Prefer direct contact? Use the phone details below or send your request via the form.
+            </p>
+
+            <div style="height:14px"></div>
+
+            <div class="list-card" style="padding:18px; border-radius:var(--radius-lg)">
+              <div style="display:flex; gap:10px; justify-content:space-between; flex-wrap:wrap">
+                <div>
+                  <label data-i18n-key="contact.phone">Phone</label>
+                  <div style="font-size:18px; margin-top:6px; font-family:'Playfair Display', ui-serif">+971 50 162 2906</div>
+                </div>
+                <div>
+                  <label data-i18n-key="contact.email">Email</label>
+                  <div style="font-size:14px; margin-top:6px; color:var(--muted)">hello@marfix.ae</div>
+                </div>
+              </div>
+
+              <div class="form-actions" style="margin-top:14px">
+                <a
+                  class="btn btn--primary"
+                  href="#"
+                  data-wa-text-en="Hi I would like to connect regarding interior services in Dubai"
+                  data-wa-text-ar="مرحباً، أود التواصل بخصوص خدمات التصميم الداخلي في دبي"
+                >WhatsApp CTA</a>
+              </div>
+              <div class="hint" data-i18n-key="contact.note">We usually reply within a short time during working hours.</div>
+            </div>
+          </div>
+
+          <div class="form-card reveal" aria-label="WhatsApp request form">
+            <form data-contact-form>
+              <div class="grid-2" style="gap:14px">
+                <div class="field">
+                  <label for="name" data-i18n-key="contact.name">Your name</label>
+                  <input id="name" name="name" type="text" autocomplete="name" required placeholder="e.g. John / مروان" />
+                </div>
+                <div class="field">
+                  <label for="projectType" data-i18n-key="contact.type">Project type</label>
+                  <select id="projectType" name="projectType" required>
+                    <option value="Interior Design">Interior Design</option>
+                    <option value="Villa Renovation">Villa Renovation</option>
+                    <option value="Apartment Renovation">Apartment Renovation</option>
+                    <option value="Office Fit-Out">Office Fit-Out</option>
+                    <option value="Custom Furniture">Custom Furniture</option>
+                    <option value="Electrical & Plumbing">Electrical & Plumbing</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field" style="margin-top:14px">
+                <label for="message" data-i18n-key="contact.message">Brief message</label>
+                <textarea id="message" name="message" required placeholder="A quick description (timing, budget, style)"></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button class="btn btn--primary" type="submit" aria-label="Send WhatsApp request" data-i18n-key="contact.send">Send request</button>
+                <div class="hint" style="max-width:360px" data-i18n-key="contact.note">We usually reply within a short time during working hours.</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer" aria-label="Footer">
+      <div class="container">
+        <div class="footer-line"></div>
+        <div>© <span id="year"></span> Marfix Technical Services Co. L.L.C • Dubai, UAE</div>
+      </div>
+    </section>
+  </main>
+
+  <a
+    class="whatsapp-fab"
+    href="https://wa.me/971501622906?text=Hi%20I%20would%20like%20to%20connect%20regarding%20interior%20services"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M20 11.5a8.5 8.5 0 0 1-12.8 7.3L4 20l1.2-3.2A8.5 8.5 0 1 1 20 11.5z"></path>
+      <path d="M8.5 9.5c1 2.5 2.5 4 5 5 .8.3 1.5-.2 2-.7l.9-.9"></path>
+    </svg>
+  </a>
+
+  <script src="js/script.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
